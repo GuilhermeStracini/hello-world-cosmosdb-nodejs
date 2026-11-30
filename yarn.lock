@@ -155,12 +155,12 @@
     enabled "2.0.x"
     kuler "^2.0.0"
 
-"@datalust/winston-seq@^3.0.1":
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/@datalust/winston-seq/-/winston-seq-3.0.1.tgz#c783fef427c07f95e1bb6a074dd1059bbb50cee2"
-  integrity sha512-jWJd5PKcj/nM5f1T65KJgKaxPJRADWe+GEWtj1yEji1H0ub4RWhBEDLYzIFdwUy365lxtc5njsakenp4Evmv+g==
+"@datalust/winston-seq@^4.0.0":
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/@datalust/winston-seq/-/winston-seq-4.0.0.tgz#089d74d9df57bb4b490546c7c62d0e1f28f04da2"
+  integrity sha512-S1+3OLItZUfhSjXBA9C6ylUF1Isdi5wjMa7C1martQ8zFC24ZekQ506Kn+K8tWze64hEKLnLDys5GM9MP+oGXg==
   dependencies:
-    seq-logging "^3.0.0"
+    seq-logging "^3.2.1"
     winston-transport "^4.9.0"
 
 "@so-ric/colorspace@^1.1.6":
@@ -364,10 +364,10 @@ semaphore@^1.1.0:
   resolved "https://registry.yarnpkg.com/semaphore/-/semaphore-1.1.0.tgz#aaad8b86b20fe8e9b32b16dc2ee682a8cd26a8aa"
   integrity sha512-O4OZEaNtkMd/K0i6js9SL+gqy0ZCBMgUvlSqHKi4IBdjhe7wB8pwztUk1BbZ1fmrvpwFrPbHzqd2w5pTcJH6LA==
 
-seq-logging@^3.0.0:
-  version "3.0.0"
-  resolved "https://registry.yarnpkg.com/seq-logging/-/seq-logging-3.0.0.tgz#efc9626a6912504d35293cc605b89260a7d67cc9"
-  integrity sha512-ys5QV0745vxBCWuZBPSkgoobuLoUMxTSz1g7ZclHqX1tXXKFLyRIIn8V89EPgDnfRiWfoSo4KSxy/E0MtOYYyw==
+seq-logging@^3.2.1:
+  version "3.2.1"
+  resolved "https://registry.yarnpkg.com/seq-logging/-/seq-logging-3.2.1.tgz#821a8e38dc0eba06d1203705d345a75d79e66927"
+  integrity sha512-6VVGdSeWm4DIUAnj3AqufawOCdKe9z0svhV3VAd8V2545Vf3bWy12BWIz7W2TkenSg7f2zC8waYc4dSPafpPqQ==
   dependencies:
     abort-controller "^3.0.0"
     node-fetch "^2.7.0"
